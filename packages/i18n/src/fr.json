@@ -7240,5 +7240,7 @@
   "Voice ID": "Identifiant de la voix",
   "Model and key are optional. The key stays in memory.": "Le modèle et la clé sont facultatifs. La clé reste en mémoire.",
   "Load voices": "Charger les voix",
-  "Cannot list voices. Enter a voice ID manually.": "Impossible de lister les voix. Saisissez un identifiant de voix manuellement."
+  "Cannot list voices. Enter a voice ID manually.": "Impossible de lister les voix. Saisissez un identifiant de voix manuellement.",
+  "RotiReel": "RotiReel",
+  "RotiReel Studio": "RotiReel Studio"
 }
