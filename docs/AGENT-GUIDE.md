@@ -1,6 +1,6 @@
-# OpenReel AI Agent — User Guide
+# RotiReel AI Studio — User Guide
 
-OpenReel can be edited by an AI agent of your choice. The same tool layer powers
+RotiReel includes AI-assisted editing through configurable model providers. The same tool layer powers
 three surfaces:
 
 - **Web BYOK chat** — chat with a model inside the browser editor.
@@ -15,7 +15,7 @@ Desktop MCP exposes the [full tool catalog](./AGENT-CAPABILITIES.md). In-app cha
 1. Open **Settings → AI** and pick a provider (**OpenAI**, **Anthropic** or an
    OpenAI-compatible endpoint), a model, and paste your API key.
 2. The chat reads the connection from the in-app AI connection store. The key is held in memory by default. Desktop users can opt into **Remember on this device** to keep a key in the OS keychain. Requests go **directly from the app to the provider** (or to your
-   endpoint) using HTTPS, or HTTP on localhost; there is no OpenReel proxy in the
+   endpoint) using HTTPS, or HTTP on localhost; there is no RotiReel proxy in the
    path, on web or on desktop.
 3. Open or create a project, then open the **AI Editor** panel (the robot icon
    in the toolbar).
@@ -38,8 +38,8 @@ local runtime that implements the OpenAI Chat Completions tool-calling format.
    **Settings → API Keys**. Keyless endpoints work without secure-storage setup.
 
 Requests go directly from the renderer to the configured endpoint and are never
-relayed through an OpenReel proxy. Because the renderer makes the call, the
-endpoint must allow CORS for the OpenReel origin. HTTP is accepted only for
+relayed through a RotiReel proxy. Because the renderer makes the call, the
+endpoint must allow CORS for the RotiReel origin. HTTP is accepted only for
 localhost. URL credentials, query strings and fragments are rejected; put bearer
 credentials in the API-key field instead.
 
