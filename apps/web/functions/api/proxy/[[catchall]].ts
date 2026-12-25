@@ -43,7 +43,7 @@ const SERVICE_CONFIG: Record<string, ServiceConfig> = {
 const ALLOWED_ORIGINS = [
   "https://video.dtplay.site",
   "https://rotireel.pages.dev",
-  "https://rotireel-preview.pages.dev",
+  "https://preview.rotireel.pages.dev",
   "https://openreel-3pq.pages.dev",
   "https://openreel.pages.dev",
   "https://openreel-preview.pages.dev",
