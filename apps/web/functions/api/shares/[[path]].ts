@@ -24,6 +24,7 @@ export async function onRequest(context: { request: Request; env: { SHARE_SERVIC
   }
   const headers = new Headers();
   if (isUpload && request.headers.has('Content-Type')) headers.set('Content-Type', request.headers.get('Content-Type')!);
+  headers.set('X-Share-Base-Url', url.origin);
   const upstream = await env.SHARE_SERVICE.fetch(new Request('https://share-service' + (isUpload ? '/shares' : path), {
     method: request.method === 'HEAD' ? 'GET' : request.method,
     headers,
