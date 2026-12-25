@@ -7240,5 +7240,7 @@
   "Voice ID": "Voice ID",
   "Model and key are optional. The key stays in memory.": "Model and key are optional. The key stays in memory.",
   "Load voices": "Load voices",
-  "Cannot list voices. Enter a voice ID manually.": "Cannot list voices. Enter a voice ID manually."
+  "Cannot list voices. Enter a voice ID manually.": "Cannot list voices. Enter a voice ID manually.",
+  "RotiReel": "RotiReel",
+  "RotiReel Studio": "RotiReel Studio"
 }
