@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [feat/ios-app, main]
+    branches: [feat/ios-app, feat/rotireel-foundation, main]
   pull_request:
     branches: [feat/ios-app, main]
 
