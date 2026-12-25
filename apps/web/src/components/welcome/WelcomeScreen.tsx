@@ -380,7 +380,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ initialTab }) => {
                   <OpenReelLogo className="w-full h-full" />
                 </div>
                 <span className="font-semibold text-xl text-text-primary tracking-tight">
-                  RotiReel Studio
+                  {t("RotiReel Studio")}
                 </span>
               </div>
 
