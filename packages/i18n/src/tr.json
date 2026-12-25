@@ -7240,5 +7240,7 @@
   "Voice ID": "Ses kimliği",
   "Model and key are optional. The key stays in memory.": "Model ve anahtar isteğe bağlıdır. Anahtar bellekte kalır.",
   "Load voices": "Sesleri yükle",
-  "Cannot list voices. Enter a voice ID manually.": "Sesler listelenemiyor. Ses kimliğini elle girin."
+  "Cannot list voices. Enter a voice ID manually.": "Sesler listelenemiyor. Ses kimliğini elle girin.",
+  "RotiReel": "RotiReel",
+  "RotiReel Studio": "RotiReel Studio"
 }
