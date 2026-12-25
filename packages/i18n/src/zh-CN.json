@@ -7240,5 +7240,7 @@
   "Voice ID": "音色 ID",
   "Model and key are optional. The key stays in memory.": "模型和密钥均为可选项。密钥仅保留在内存中。",
   "Load voices": "加载音色",
-  "Cannot list voices. Enter a voice ID manually.": "无法列出音色，请手动输入音色 ID。"
+  "Cannot list voices. Enter a voice ID manually.": "无法列出音色，请手动输入音色 ID。",
+  "RotiReel": "RotiReel",
+  "RotiReel Studio": "RotiReel Studio"
 }
