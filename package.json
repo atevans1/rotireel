@@ -1,8 +1,8 @@
 {
-  "name": "rotireel-studio",
+  "name": "openreel",
   "version": "2.0.4",
   "private": true,
-  "description": "RotiReel Studio — professional video editing and AI creative studio",
+  "description": "Professional video, audio, and photo editing in your browser",
   "type": "module",
   "scripts": {
     "dev": "pnpm --filter @openreel/web dev",
@@ -43,12 +43,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/atevans1/rotireel.git"
+    "url": "https://github.com/Augani/openreel-video.git"
   },
   "bugs": {
-    "url": "https://github.com/atevans1/rotireel/issues"
+    "url": "https://github.com/Augani/openreel-video/issues"
   },
-  "homepage": "https://video.dtplay.site",
+  "homepage": "https://open-reel.niiyeboah1996.workers.dev/",
   "engines": {
     "node": ">=18.0.0",
     "pnpm": ">=8.0.0"
