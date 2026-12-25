@@ -7240,5 +7240,7 @@
   "Voice ID": "ID giọng nói",
   "Model and key are optional. The key stays in memory.": "Mô hình và khóa là tùy chọn. Khóa chỉ nằm trong bộ nhớ.",
   "Load voices": "Tải giọng nói",
-  "Cannot list voices. Enter a voice ID manually.": "Không thể liệt kê giọng nói. Hãy nhập ID giọng nói theo cách thủ công."
+  "Cannot list voices. Enter a voice ID manually.": "Không thể liệt kê giọng nói. Hãy nhập ID giọng nói theo cách thủ công.",
+  "RotiReel": "RotiReel",
+  "RotiReel Studio": "RotiReel Studio"
 }
