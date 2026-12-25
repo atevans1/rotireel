@@ -9,7 +9,7 @@ pages_build_output_dir = "dist"
 
 
 [env.production]
-name = "openreel"
+name = "rotireel"
 
 [[env.production.services]]
 binding = "SHARE_SERVICE"
