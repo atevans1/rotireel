@@ -13,7 +13,7 @@ export const OPENREEL_CLOUD_URL = isDev
   : "https://api.openreel.video";
 
 /** Media shares use a public Pages route while the API domain is being restored. */
-export const SHARE_API_URL = isDev ? OPENREEL_CLOUD_URL : "https://openreel-3pq.pages.dev/api";
+export const SHARE_API_URL = isDev ? OPENREEL_CLOUD_URL : "/api";
 
 /**
  * Third-party API base URLs.
