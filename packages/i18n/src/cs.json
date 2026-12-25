@@ -7240,5 +7240,7 @@
   "Voice ID": "ID hlasu",
   "Model and key are optional. The key stays in memory.": "Model a klíč jsou volitelné. Klíč zůstává v paměti.",
   "Load voices": "Načíst hlasy",
-  "Cannot list voices. Enter a voice ID manually.": "Nelze načíst seznam hlasů. Zadejte ID hlasu ručně."
+  "Cannot list voices. Enter a voice ID manually.": "Nelze načíst seznam hlasů. Zadejte ID hlasu ručně.",
+  "RotiReel": "RotiReel",
+  "RotiReel Studio": "RotiReel Studio"
 }
