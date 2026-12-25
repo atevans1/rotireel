@@ -221,9 +221,23 @@ app.post('/shares', async (c) => {
       },
     });
 
+    const requestedShareOrigin = c.req.header('X-Share-Base-Url') || '';
+    let shareOrigin = 'https://video.dtplay.site';
+    try {
+      const candidate = new URL(requestedShareOrigin);
+      const isRotiReelHost = candidate.hostname === 'video.dtplay.site'
+        || candidate.hostname === 'rotireel.pages.dev'
+        || candidate.hostname.endsWith('.rotireel.pages.dev');
+      if (candidate.protocol === 'https:' && isRotiReelHost) {
+        shareOrigin = candidate.origin;
+      }
+    } catch {
+      // Keep the production RotiReel origin when no valid Pages origin was supplied.
+    }
+
     return c.json({
       shareId,
-      shareUrl: `https://openreel-3pq.pages.dev/#/share/${shareId}`,
+      shareUrl: `${shareOrigin}/#/share/${shareId}`,
       expiresAt,
     }, 201);
   } catch (error) {
