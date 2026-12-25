@@ -57,8 +57,9 @@ async function uploadShare(request: Request, env: Env): Promise<Response> {
     return json({ error: "A multipart form with a file is required" }, 400);
   }
 
-  const file = form.get("file");
-  if (!file || typeof file === "string" || typeof file.stream !== "function") {
+  // Cloudflare Workers exposes a FormDataEntryValue type that can omit File in some type bundles.
+  const file = form.get("file") as unknown as File | null;
+  if (!file || typeof file.stream !== "function") {
     return json({ error: "No file provided" }, 400);
   }
 
