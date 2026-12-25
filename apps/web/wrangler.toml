@@ -17,3 +17,7 @@ service = "openreel-cloud"
 
 [env.preview]
 name = "rotireel-preview"
+
+[[env.preview.services]]
+binding = "SHARE_SERVICE"
+service = "openreel-cloud"
