@@ -8,7 +8,10 @@
 		"start": "wrangler dev",
 		"typecheck": "tsc --noEmit",
 		"test:run": "vitest run",
-		"cf-typegen": "wrangler types"
+		"cf-typegen": "wrangler types",
+		"dev:share": "wrangler dev --config wrangler.share.jsonc",
+		"deploy:share": "wrangler deploy --config wrangler.share.jsonc",
+		"deploy:share:preview": "wrangler deploy --config wrangler.share.jsonc --env preview"
 	},
 	"devDependencies": {
 		"@cloudflare/workers-types": "^4.20260117.0",

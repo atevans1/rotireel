@@ -1,0 +1,27 @@
+{
+  "$schema": "https://unpkg.com/wrangler@3/config-schema.json",
+  "name": "rotireel-share",
+  "main": "src/rotireel-share-worker.ts",
+  "compatibility_date": "2026-12-25",
+  "workers_dev": true,
+  "r2_buckets": [
+    {
+      "binding": "SHARES_BUCKET",
+      "bucket_name": "rotireel-shares"
+    }
+  ],
+  "env": {
+    "preview": {
+      "name": "rotireel-share-preview",
+      "r2_buckets": [
+        {
+          "binding": "SHARES_BUCKET",
+          "bucket_name": "rotireel-shares-preview"
+        }
+      ]
+    }
+  },
+  "observability": {
+    "enabled": true
+  }
+}

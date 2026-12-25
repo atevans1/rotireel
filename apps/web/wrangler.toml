@@ -13,11 +13,11 @@ name = "rotireel"
 
 [[env.production.services]]
 binding = "SHARE_SERVICE"
-service = "openreel-cloud"
+service = "rotireel-share"
 
 [env.preview]
 name = "rotireel-preview"
 
 [[env.preview.services]]
 binding = "SHARE_SERVICE"
-service = "openreel-cloud"
+service = "rotireel-share-preview"
