@@ -7,7 +7,7 @@ import { DOCS_URL, ISSUES_URL } from "./about-links";
 import { useT } from "@openreel/i18n/react";
 
 export { DOCS_URL, ISSUES_URL };
-const LICENSE_URL = "https://github.com/Augani/openreel-video/blob/main/LICENSE";
+const LICENSE_URL = "https://github.com/atevans1/rotireel/blob/main/LICENSE";
 
 function runtimeLabel(): string {
   return typeof window !== "undefined" && window.openreel?.platform === "desktop" ? "Desktop app" : "Browser";
@@ -42,7 +42,7 @@ export function AboutDialog({ open, onOpenChange }: AboutDialogProps) {
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-sm" data-testid="about-dialog">
         <DialogHeader>
-          <DialogTitle>{t("About OpenReel")}</DialogTitle>
+          <DialogTitle>{t("About RotiReel")}</DialogTitle>
           <DialogDescription>{t("An open source video editor for the browser and desktop.")}</DialogDescription>
         </DialogHeader>
         <dl className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-1.5 text-[12px]">
