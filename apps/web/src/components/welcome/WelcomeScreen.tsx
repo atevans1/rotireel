@@ -81,7 +81,7 @@ const FORMAT_OPTIONS: FormatOption[] = [
     description: "TikTok, Reels, Shorts",
     dimensions: "1080 × 1920",
     icon: Smartphone,
-    gradient: "from-emerald-500/20 to-teal-500/20",
+    gradient: "from-purple-500/20 to-fuchsia-500/20",
   },
   {
     id: "horizontal",
@@ -363,8 +363,8 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ initialTab }) => {
   const nativeDownload = isDesktopRuntime() ? window.openreel?.appleSiliconDownload : undefined;
   return (
     <div className="fixed inset-0 z-50 bg-background overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(34,197,94,0.05),transparent_60%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,rgba(34,197,94,0.03),transparent_50%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(106,13,173,0.08),transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,rgba(240,196,25,0.045),transparent_50%)]" />
 
       <div data-testid="welcome-scroller" className="relative h-full overflow-y-auto">
         <div className="flex min-h-full flex-col items-center px-6 py-4">
@@ -380,7 +380,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ initialTab }) => {
                   <OpenReelLogo className="w-full h-full" />
                 </div>
                 <span className="font-semibold text-xl text-text-primary tracking-tight">
-                  Open Reel Video
+                  RotiReel Studio
                 </span>
               </div>
 
@@ -390,7 +390,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ initialTab }) => {
                   compact ? "text-3xl mb-1" : "text-4xl sm:text-5xl mb-3",
                 )}
               >
-                {t("From idea to export.")}
+                {t("Make every frame count.")}
               </span>
               <span
                 className={cn(

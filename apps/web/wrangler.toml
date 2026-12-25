@@ -1,20 +1,19 @@
-name = "openreel"
+name = "rotireel"
 compatibility_date = "2024-01-01"
 pages_build_output_dir = "dist"
 
-# Cloudflare Pages configuration for OpenReel video editor
+# Cloudflare Pages configuration for RotiReel Studio
 # This app requires special headers for SharedArrayBuffer (used by FFmpeg.wasm)
 # Custom domains:
-# - app.openreel.video opens the standard video editor flow
-# - motion.openreel.video currently falls back to the standard editor while
-#   Motion Creator is disabled in the web app feature configuration
+# - video.dtplay.site opens RotiReel Studio
+
 
 [env.production]
-name = "openreel"
+name = "rotireel"
 
 [[env.production.services]]
 binding = "SHARE_SERVICE"
 service = "openreel-cloud"
 
 [env.preview]
-name = "openreel-preview"
+name = "rotireel-preview"
