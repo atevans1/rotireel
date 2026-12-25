@@ -3,7 +3,7 @@
   "name": "rotireel-share",
   "main": "src/rotireel-share-worker.ts",
   "compatibility_date": "2026-12-25",
-  "workers_dev": true,
+  "workers_dev": false,
   "r2_buckets": [
     {
       "binding": "SHARES_BUCKET",
