@@ -248,7 +248,7 @@ export function ChatPanel({ onClose }: { onClose?: () => void }): JSX.Element {
     <div className="workspace-chat relative flex h-full flex-col bg-bg-1" data-tour="ai-chat">
       <header className="workspace-chat-header">
         <span className="shrink-0 text-[13px] font-semibold text-fg">
-          {t("Assistant")}
+          {t("AI Studio")}
         </span>
         <ShadcnButton
           aria-label={configured ? `${connection.provider} · ${connection.model}` : t("No model connected")}
